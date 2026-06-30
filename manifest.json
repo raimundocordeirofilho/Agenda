@@ -1,0 +1,25 @@
+{
+  "name": "Agenda",
+  "short_name": "Agenda",
+  "description": "Agenda simples com calendário mensal e anotações diárias",
+  "display": "standalone",
+  "start_url": "./agenda.html",
+  "scope": "./",
+  "background_color": "#f3ede1",
+  "theme_color": "#2b2620",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
